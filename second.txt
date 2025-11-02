@@ -1,1 +1,2 @@
 the second file created for the git.
+this is the modified code in the second file
